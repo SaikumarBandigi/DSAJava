@@ -12,6 +12,8 @@ public class MinimumCostClimbingStairs {
 
         int n = costs.length;
         int[] minCost = new int[n + 1];
+        //  0  0  10  15
+        // 20+10,15+0 -> 15
 
         minCost[0] = 0;
         minCost[1] = 0;
